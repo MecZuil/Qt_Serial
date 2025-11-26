@@ -1,0 +1,9 @@
+/*QPlainTextEdit#plainTextEdit_revmes{    background:transparent;
+                                        border:none;
+}*/
+/*QPlainTextEdit#plainTextEdit_revmes QScrollBar:vertical{ background:transparent;
+
+}*/
+/*QMainWindow {background-image: url(:/icons/res/sea.png); }*/
+
+

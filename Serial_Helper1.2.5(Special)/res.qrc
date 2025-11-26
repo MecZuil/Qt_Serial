@@ -1,0 +1,11 @@
+<RCC>
+    <qresource prefix="/icons">
+        <file>res/man.jpg</file>
+        <file>res/sea.png</file>
+        <file>res/logo.png</file>
+        <file>res/head.jpg</file>
+    </qresource>
+    <qresource prefix="/">
+        <file>style.qss</file>
+    </qresource>
+</RCC>
